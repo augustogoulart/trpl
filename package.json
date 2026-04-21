@@ -1,0 +1,43 @@
+{
+  "name": "trpl",
+  "version": "0.0.1",
+  "description": "A TypeScript REPL.",
+  "keywords": [
+    "typescript",
+    "repl",
+    "ts",
+    "interactive",
+    "shell"
+  ],
+  "license": "MIT",
+  "author": "Augusto Goulart <augusto@goulart.me>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/augustogoulart/trpl.git"
+  },
+  "homepage": "https://github.com/augustogoulart/trpl#readme",
+  "bugs": {
+    "url": "https://github.com/augustogoulart/trpl/issues"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "trpl": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0"
+  }
+}
